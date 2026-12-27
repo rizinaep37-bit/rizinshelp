@@ -1,0 +1,19 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#000;color:#f2f2f2;font:16px/1.6 system-ui,sans-serif}
+a{color:inherit}header{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:#000e;border-bottom:1px solid #2b2b2b}
+.brand{font-weight:800;text-decoration:none}nav a{margin-left:24px;text-decoration:none;color:#aaa;transition:color .2s}nav a:hover{color:#fff}#menu{display:none}
+main,footer{max-width:1100px;margin:auto;padding:0 5vw}section{padding:72px 0;border-bottom:1px solid #2b2b2b}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;letter-spacing:-.03em;margin:0}h2{font-size:2rem;margin-top:0}
+.hero,.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}.hero{align-items:center}
+.btn{display:inline-block;margin:6px 0;padding:12px 20px;border:1px solid #fff;border-radius:8px;background:#fff;color:#000;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.alt{background:none;color:#fff}
+.graph{margin:0;padding:20px;border:1px solid #3d3d3d;border-radius:14px;background:#0b0b0b linear-gradient(#222 1px,transparent 1px) 0 0/100% 40px}
+.graph svg{width:100%;max-height:340px}#curve{fill:none;stroke:#fff;stroke-width:3}#dot{fill:#fff}input[type=range]{width:100%;accent-color:#fff}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.features div{border-top:1px solid #2b2b2b;padding:18px 0}dt{font-weight:700;font-size:1.15rem}dd{margin:0;color:#aaa}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}img{width:100%;height:auto;border:1px solid #2b2b2b;border-radius:10px}
+.os{min-width:0;padding:24px;background:#0b0b0b;border:1px solid #2b2b2b;border-radius:12px}.os h3{margin:0;font-size:1.6rem}
+code{background:#1c1c1c;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+details{border-top:1px solid #2b2b2b;padding:16px 0}summary{cursor:pointer;font-weight:600}details[open] p{animation:in .3s}@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+footer{color:#888;padding-top:30px;padding-bottom:30px;font-size:.85rem}
+@media(max-width:760px){.hero,.two,.features,.shots{grid-template-columns:1fr}#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:#000;border-bottom:1px solid #2b2b2b}nav.open{display:grid}nav a{margin:0;padding:12px 5vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
